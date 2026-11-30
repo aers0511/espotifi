@@ -1,5 +1,7 @@
 package com.bda.enums;
 
-public class TipoFavorito {
-
+public enum TipoFavorito {
+    ARTISTA,
+    ALBUM,
+    CANCION
 }

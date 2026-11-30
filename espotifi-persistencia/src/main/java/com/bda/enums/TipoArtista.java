@@ -1,5 +1,6 @@
 package com.bda.enums;
 
-public class TipoArtista {
-
+public enum TipoArtista {
+    SOLISTA,
+    BANDA
 }
