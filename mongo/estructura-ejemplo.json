@@ -1,0 +1,112 @@
+{
+  "usuarios": [
+    {
+      "_id": {
+        "$oid": "674a10000000000000000001"
+      },
+      "nombreUsuario": "ejemplo",
+      "correo": "ejemplo@example.com",
+      "passwordHash": "NO_ES_UN_HASH_REAL_REGISTRAR_DESDE_LA_APLICACION",
+      "imagenPerfil": null,
+      "fechaRegistro": {
+        "$date": "2026-11-30T15:00:00Z"
+      },
+      "favoritos": [
+        {
+          "tipoElemento": "ARTISTA",
+          "nombre": "Banda Demo",
+          "genero": "Rock",
+          "generosRelacionados": [
+            "Rock"
+          ],
+          "imagen": "imagenes/artistas.png",
+          "artistaNombre": null,
+          "albumNombre": null,
+          "numeroPista": null,
+          "duracion": null,
+          "fechaAgregado": {
+            "$date": "2026-11-30T15:30:00Z"
+          }
+        }
+      ],
+      "generosNoDeseados": [
+        {
+          "genero": "Reggaeton",
+          "fechaAgregado": {
+            "$date": "2026-11-30T16:00:00Z"
+          }
+        }
+      ]
+    }
+  ],
+  "artistas": [
+    {
+      "_id": {
+        "$oid": "674a30000000000000000001"
+      },
+      "nombre": "Banda Demo",
+      "imagen": "imagenes/artistas.png",
+      "genero": "Rock",
+      "tipo": "BANDA",
+      "integrantes": [
+        {
+          "_id": {
+            "$oid": "674a40000000000000000001"
+          },
+          "nombreCompleto": "Vocalista Demo",
+          "nombreArtisticoEnBanda": "Vocal Demo",
+          "rol": "Vocalista",
+          "fechaIngreso": {
+            "$date": "2010-01-01T00:00:00Z"
+          },
+          "fechaSalida": null
+        }
+      ]
+    }
+  ],
+  "albumes": [
+    {
+      "_id": {
+        "$oid": "674a50000000000000000001"
+      },
+      "nombre": "Album Demo",
+      "fechaLanzamiento": {
+        "$date": "2020-01-01T00:00:00Z"
+      },
+      "genero": "Rock",
+      "portada": "imagenes/albums.png",
+      "artista": {
+        "nombre": "Banda Demo",
+        "tipo": "BANDA",
+        "genero": "Rock",
+        "imagen": "imagenes/artistas.png"
+      },
+      "canciones": [
+        {
+          "_id": {
+            "$oid": "674a60000000000000000001"
+          },
+          "nombre": "Cancion Demo 1",
+          "duracion": 180,
+          "numeroPista": 1
+        },
+        {
+          "_id": {
+            "$oid": "674a60000000000000000002"
+          },
+          "nombre": "Cancion Demo 2",
+          "duracion": 200,
+          "numeroPista": 2
+        },
+        {
+          "_id": {
+            "$oid": "674a60000000000000000003"
+          },
+          "nombre": "Cancion Demo 3",
+          "duracion": 220,
+          "numeroPista": 3
+        }
+      ]
+    }
+  ]
+}
